@@ -1,25 +1,24 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E3A8A,100:0284C7&height=210&section=header&text=Adithyan%20Raja&fontSize=54&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20M.S.%20CSE%20%40%20University%20of%20Michigan%20%7C%20Systems%20%26%20AI&descAlignY=63&descSize=17" alt="Adithyan Raja Banner" />
-</div>
+  <h1>Adithyan Raja</h1>
+  <h3>Software Engineer &nbsp;|&nbsp; M.S. CSE @ University of Michigan &nbsp;|&nbsp; Distributed Systems &amp; AI</h3>
 
-<div align="center">
-  <a href="https://github.com/adithyan-raja">
+  <a href="https://github.com/adithyan2020">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+scalable+distributed+systems+%26+GPU-accelerated+AI;3%2B+years+shipping+production+microservices+%26+ML+at+Optum;Contributing+to+Kubernetes%2C+DuckDB%2C+vLLM+%26+LangChain;M.S.+Computer+Science+%40+University+of+Michigan+(Ann+Arbor%2C+MI)" alt="Typing SVG" />
   </a>
+
+  <p>
+    <a href="https://linkedin.com/in/adithyan-raja">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:adithynr@umich.edu">
+      <img src="https://img.shields.io/badge/Email-adithynr%40umich.edu-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <img src="https://img.shields.io/badge/Location-Ann%20Arbor%2C%20MI-00274C?style=for-the-badge&logo=googlemaps&logoColor=FFCB05" alt="Location" />
+    <img src="https://komarev.com/ghpvc/?username=adithyan2020&color=0284C7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  </p>
 </div>
 
-<p align="center">
-  <a href="https://linkedin.com/in/adithyan-raja">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:adithynr@umich.edu">
-    <img src="https://img.shields.io/badge/Email-adithynr%40umich.edu-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Ann%20Arbor%2C%20MI-00274C?style=for-the-badge&logo=googlemaps&logoColor=FFCB05" alt="Location" />
-  <img src="https://komarev.com/ghpvc/?username=adithyan-raja&color=0284C7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
-
-<br />
+---
 
 ## About Me
 
@@ -200,20 +199,20 @@ The worst bugs in distributed storage systems only appear under rare timing comb
 ## GitHub Activity & Metrics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=adithyan-raja&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=E2E8F0" alt="Adithyan's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithyan-raja&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=adithyan2020&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=F59E0B&text_color=E2E8F0" alt="Adithyan's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adithyan2020&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=adithyan-raja&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=adithyan2020&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8" alt="GitHub Streak" />
 </div>
 
 <br />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adithyan-raja&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F59E0B&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adithyan2020&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F59E0B&area=true&hide_border=true" alt="Contribution Activity Graph" />
 </div>
 
 ---
@@ -223,7 +222,3 @@ The worst bugs in distributed storage systems only appear under rare timing comb
 When I'm not profiling kernels, debugging distributed state, or experimenting with multi-agent architectures, you'll usually find me lifting weights at the gym (deadlift days are the best days) or heading out for a long bike ride to clear my head.
 
 Always up for talking distributed systems, compilers, GPU performance, applied AI, or interesting engineering challenges. Feel free to reach out on [LinkedIn](https://linkedin.com/in/adithyan-raja) or send an email to [adithynr@umich.edu](mailto:adithynr@umich.edu).
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0D1117&height=110&section=footer" alt="Footer Banner" />
-</div>
